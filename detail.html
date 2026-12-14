@@ -95,7 +95,7 @@
             return `${baseUrl}${page}${location.search}${location.hash}`;
         }
         if (ukiyoModeLink) ukiyoModeLink.href = preserveModeLocation(location.hostname === 'localhost' ? 'http://localhost:4188/' : 'https://akashuraguitars.github.io/light/');
-        if (englishModeLink) englishModeLink.href = `detail-en.html${location.search}${location.hash}`;
+        if (englishModeLink) englishModeLink.href = `https://akashuraguitars.github.io/detail-en.html${location.search}${location.hash}`;
 
         function toggleProducts() { dropdown.classList.toggle('hidden'); storyDropdown.classList.add('hidden'); }
         function toggleStory() { storyDropdown.classList.toggle('hidden'); dropdown.classList.add('hidden'); }
